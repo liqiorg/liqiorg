@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" fill="none">
+  <defs>
+    <pattern id="dots-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#F4F4F5" fill-opacity="0.06"/>
+    </pattern>
+    <radialGradient id="glow-blue-dark" cx="82%" cy="18%" r="50%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-amber-dark" cx="16%" cy="88%" r="46%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="218" rx="16" fill="url(#dots-dark)"/>
+  <rect x="1" y="1" width="898" height="218" rx="16" fill="url(#glow-blue-dark)"/>
+  <rect x="1" y="1" width="898" height="218" rx="16" fill="url(#glow-amber-dark)"/>
+
+  <!-- Left: Identity -->
+  <g>
+    <rect x="44" y="34" width="182" height="24" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <circle cx="58" cy="46" r="3.5" fill="#F59E0B"/>
+    <text x="69" y="50" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.04em">LIQI.ORG · OPEN SOURCE</text>
+
+    <text x="44" y="106" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.03em">Hi, I'm Ricky.</text>
+
+    <text x="44" y="138" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Product Manager &amp; Indie Developer</text>
+
+    <text x="44" y="176" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Building open-source tools across hardware, web, and programmable video.</text>
+  </g>
+
+  <!-- Right: Ecosystem Cards -->
+  <g>
+    <!-- Card 1: Gamepadly -->
+    <rect x="530" y="34" width="326" height="68" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <g transform="translate(546, 50)">
+      <rect width="36" height="36" rx="9" fill="#007AFF"/>
+      <g transform="scale(0.0703125)">
+        <path d="M220 178V200H264V178H330V200H352V222H374V266H396V376H374V398H308V354H286V332H198V354H176V398H110V376H88V266H110V222H132V200H154V178Z M198 244H176V266H154V288H176V310H198V288H220V266H198Z M330 288V266H308V244H286V266H264V288H286V310H308V288Z M308 266V288H286V266Z" fill="#FFFFFF" fill-rule="evenodd"/>
+        <path d="M374 156H396V178H374Z M396 156V134H418V156Z M330 112H352V156H330Z M396 200H440V222H396Z" fill="#FFFFFF" fill-rule="evenodd"/>
+      </g>
+    </g>
+    <text x="596" y="64" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">Gamepadly</text>
+    <rect x="782" y="49" width="58" height="20" rx="6" fill="#0A84FF" fill-opacity="0.16"/>
+    <text x="811" y="62.5" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">3 repos</text>
+    <text x="596" y="84" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">sdk · desktop · link</text>
+
+    <!-- Card 2: Imgcli -->
+    <rect x="530" y="118" width="326" height="68" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <g transform="translate(546, 134)">
+      <rect width="36" height="36" rx="9" fill="#21262D" stroke="#30363D" stroke-width="1"/>
+      <g transform="translate(7.5, 7.5) scale(0.84) translate(-19.5, -19.5)">
+        <path d="M23 33L23 38.1Q23 43 27.077 40.282L41 31L33 25" stroke="#F0F6FC" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="23" cy="23" r="3.4" fill="#F0F6FC"/>
+      </g>
+    </g>
+    <text x="596" y="148" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">Imgcli</text>
+    <rect x="782" y="133" width="58" height="20" rx="6" fill="#30363D" fill-opacity="0.6"/>
+    <text x="811" y="146.5" text-anchor="middle" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">4 repos</text>
+    <text x="596" y="168" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">scenes · cli · mcp · skills</text>
+  </g>
+</svg>
