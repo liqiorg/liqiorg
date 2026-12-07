@@ -16,14 +16,18 @@ Open-source controller diagnostics, WebHID haptics, and Windows companion stack.
 | **[gamepadly/gamepadly-desktop](https://github.com/gamepadly/gamepadly-desktop)** | Windows (.NET 10) controller companion — wireless BLE & wired USB-C Nintendo Switch 2 Pro bridge | [Latest Release](https://github.com/gamepadly/gamepadly-desktop/releases/latest) |
 | **[gamepadly/gamepadly-link](https://github.com/gamepadly/gamepadly-link)** | ~165 KB user-mode Windows WASAPI 4-channel haptics & controller speaker companion | [Latest Release](https://github.com/gamepadly/gamepadly-link/releases/latest) |
 
-### China Travel Status · [chinatravelstatus.com](https://chinatravelstatus.com)
+### Imgcli · [imgcli.com](https://imgcli.com)
 
-Structured, source-backed travel status dashboard and guide for international visitors to China.
+Premium visual assets CLI for AI agents — deterministic OG cards, browser mockups, spring-physics motion graphics & videos, and asset audits with zero headless browser.
 
 | Repository | Description | Quick Entry |
 | :--- | :--- | :--- |
-| **[liqilabs/chinatravelstatus](https://github.com/liqilabs/chinatravelstatus)** | Live travel status across visas, payments, internet, and transport for foreign visitors to China | [Visit Site](https://chinatravelstatus.com) |
+| **[imgcli/imgcli](https://github.com/imgcli/imgcli)** | MIT CLI (`@imgcli/cli`) & bundled Agent Skill for images, motion graphics, Remotion TSX export, verified stock, and local asset optimization | `npm i -g @imgcli/cli` |
+
+### More Open Source
+
+- **[liqilabs/chinatravelstatus](https://github.com/liqilabs/chinatravelstatus)** — Structured, source-backed travel status dashboard and guide for international visitors to China ([chinatravelstatus.com](https://chinatravelstatus.com))
 
 ---
 
-[liqi.org](https://liqi.org) · [gamepadly.com](https://gamepadly.com) · [chinatravelstatus.com](https://chinatravelstatus.com) · [X (@liqiorg)](https://x.com/liqiorg) · [Reddit](https://reddit.com/user/liqiorg)
+[liqi.org](https://liqi.org) · [gamepadly.com](https://gamepadly.com) · [imgcli.com](https://imgcli.com) · [chinatravelstatus.com](https://chinatravelstatus.com) · [X (@liqiorg)](https://x.com/liqiorg) · [Reddit](https://reddit.com/user/liqiorg)
