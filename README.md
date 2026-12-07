@@ -16,21 +16,14 @@ Open-source controller diagnostics, WebHID haptics, and Windows companion stack.
 | **[gamepadly/gamepadly-desktop](https://github.com/gamepadly/gamepadly-desktop)** | Windows (.NET 10) controller companion — wireless BLE & wired USB-C Nintendo Switch 2 Pro bridge | [Latest Release](https://github.com/gamepadly/gamepadly-desktop/releases/latest) |
 | **[gamepadly/gamepadly-link](https://github.com/gamepadly/gamepadly-link)** | ~165 KB user-mode Windows WASAPI 4-channel haptics & controller speaker companion | [Latest Release](https://github.com/gamepadly/gamepadly-link/releases/latest) |
 
-### Imgcli · [imgcli.com](https://imgcli.com)
+### China Travel Status · [chinatravelstatus.com](https://chinatravelstatus.com)
 
-40 MIT-licensed Remotion motion scenes, browser video editor, and zero-config CLI / MCP / Skills tooling for AI coding agents.
+Structured, source-backed travel status dashboard and guide for international visitors to China.
 
 | Repository | Description | Quick Entry |
 | :--- | :--- | :--- |
-| **[imgcli/imgcli](https://github.com/imgcli/imgcli)** | 40 original MIT Remotion motion scenes, `ImgcliTheme` primitives, and local Remotion Studio preview | [Browse Catalog](https://imgcli.com/components) |
-| **[imgcli/cli](https://github.com/imgcli/cli)** | Zero-dependency CLI that copies editable component source directly into any Remotion project | `npx @imgcli/cli add` |
-| **[imgcli/mcp](https://github.com/imgcli/mcp)** | Zero-config, offline-first local MCP server for searching scenes, props, and motion rules | `npx -y @imgcli/mcp@latest` |
-| **[imgcli/skills](https://github.com/imgcli/skills)** | 7 Remotion Agent Skills plus Claude Code & Cursor plugins | `npx skills add imgcli/skills` |
-
-### More Open Source
-
-- **[liqilabs/chinatravelstatus](https://github.com/liqilabs/chinatravelstatus)** — Structured travel status dashboard and guide for international visitors to China ([chinatravelstatus.com](https://chinatravelstatus.com))
+| **[liqilabs/chinatravelstatus](https://github.com/liqilabs/chinatravelstatus)** | Live travel status across visas, payments, internet, and transport for foreign visitors to China | [Visit Site](https://chinatravelstatus.com) |
 
 ---
 
-[liqi.org](https://liqi.org) · [gamepadly.com](https://gamepadly.com) · [imgcli.com](https://imgcli.com) · [X (@liqiorg)](https://x.com/liqiorg) · [Reddit](https://reddit.com/user/liqiorg)
+[liqi.org](https://liqi.org) · [gamepadly.com](https://gamepadly.com) · [chinatravelstatus.com](https://chinatravelstatus.com) · [X (@liqiorg)](https://x.com/liqiorg) · [Reddit](https://reddit.com/user/liqiorg)
