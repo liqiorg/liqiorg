@@ -13,8 +13,7 @@ Open-source controller diagnostics, WebHID haptics, and Windows companion stack.
 | Repository | Description | Quick Entry |
 | :--- | :--- | :--- |
 | **[gamepadly/gamepadly-sdk](https://github.com/gamepadly/gamepadly-sdk)** | Zero-dependency TypeScript WebHID & haptics SDK — PS5 DualSense adaptive triggers, Switch Pro HD Rumble, Xbox impulse triggers | `npm i @gamepadly/sdk` |
-| **[gamepadly/gamepadly-desktop](https://github.com/gamepadly/gamepadly-desktop)** | Windows (.NET 10) controller companion — wireless BLE & wired USB-C Nintendo Switch 2 Pro bridge | [Latest Release](https://github.com/gamepadly/gamepadly-desktop/releases/latest) |
-| **[gamepadly/gamepadly-link](https://github.com/gamepadly/gamepadly-link)** | ~165 KB user-mode Windows WASAPI 4-channel haptics & controller speaker companion | [Latest Release](https://github.com/gamepadly/gamepadly-link/releases/latest) |
+| **[gamepadly/gamepadly-desktop](https://github.com/gamepadly/gamepadly-desktop)** | Free Windows (.NET 10) app for Switch 1/2 Pro & Joy-Con 2 (wireless optical mouse, Xbox 360 / Switch Pro live hot-swap, HD Rumble, 6-axis motion) | [Latest Release](https://github.com/gamepadly/gamepadly-desktop/releases/latest) |
 
 ### Imgcli · [imgcli.com](https://imgcli.com)
 
