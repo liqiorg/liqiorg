@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Hi, I'm Ricky — Product Manager & Indie Developer" src="./assets/banner-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
+  <img alt="Design. Code. Play. - Ricky (@liqiorg)" src="./assets/banner-light.png" width="100%" />
 </picture>
 
 <br />
